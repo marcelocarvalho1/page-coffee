@@ -14,6 +14,11 @@
     <header class="header">
       <div class="container">
         <img class="header-logo" src="assets/logo.svg" alt="Logo" />
+        <button class="header-menu-toggle" aria-label="Abrir menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
         <nav class="header-menu">
           <a href="#">Home</a>
           <a href="#">Sobre</a>
@@ -90,5 +95,13 @@
     <footer class="footer">
       <p>Copyright © 2024 todos os direitos reservados.</p>
     </footer>
+    <script>
+      const toggle = document.querySelector('.header-menu-toggle');
+      const menu = document.querySelector('.header-menu');
+      toggle.addEventListener('click', () => {
+        menu.classList.toggle('active');
+        toggle.classList.toggle('active');
+      });
+    </script>
   </body>
 </html>

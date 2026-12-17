@@ -1,0 +1,19 @@
+{
+  "name": "page-coffee",
+  "version": "1.0.0",
+  "description": "Página de apresentação para uma cafeteria, destacando serviços, história e informações de contato.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marcelocarvalho1/page-coffee.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/marcelocarvalho1/page-coffee/issues"
+  },
+  "homepage": "https://github.com/marcelocarvalho1/page-coffee#readme"
+}
